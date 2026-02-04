@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.ElorMov" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/light_blue</item>
+        <item name="colorPrimaryDark">@color/dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary / Accent -->
+        <item name="colorSecondary">@color/highlight</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/panel_background</item>
+        <item name="colorOnSurface">@color/label_text</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/label_text</item>
+        <item name="android:textColorSecondary">@color/subtitle_text</item>
+        <item name="android:textColor">@color/label_text</item>
+
+        <!-- Buttons -->
+        <item name="materialButtonStyle">@style/GradientButton.Base</item>
+
+        <!-- Input Fields -->
+        <item name="textInputStyle">@style/Widget.Material3.TextInputLayout.FilledBox.Dense</item>
+
+        <!-- Use custom shapes -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.ElorMov.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.ElorMov.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.ElorMov.LargeComponent</item>
+
+    </style>
+
+    <style name="Theme.ElorMov" parent="Base.Theme.ElorMov" />
+
+</resources>

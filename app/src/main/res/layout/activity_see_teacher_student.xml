@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="visible"
+    tools:context=".SeeTeacherStudent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="440dp"
+        android:layout_height="81dp"
+        android:background="@drawable/blue_gradient"
+        android:minHeight="?attr/actionBarSize"
+        android:padding="0dp"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center|center_horizontal"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/back"
+                android:layout_width="49dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#00FFFFFF"
+                android:contentDescription="@string/back"
+                app:srcCompat="@drawable/back" />
+
+            <TextView
+                android:id="@+id/timetableTextView"
+                android:layout_width="318dp"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="@string/consultarusuarios"
+                android:textColor="#FAF0F0"
+                android:textSize="24sp" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <EditText
+        android:id="@+id/filtername"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:inputType="text"
+        android:hint="@string/filtername"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <EditText
+        android:id="@+id/filterlastname"
+        android:layout_width="130dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="8dp"
+        android:inputType="text"
+        android:hint="@string/filterlastname"
+        android:textSize="15sp"
+        app:layout_constraintStart_toEndOf="@id/filtername"
+        app:layout_constraintTop_toTopOf="@id/filtername" />
+
+    <Button
+        android:id="@+id/buttonfilter"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/filterbutton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/filtername" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/studentCardView"
+        android:layout_width="0dp"
+        android:layout_height="350dp"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/studentimagecontainer"
+        app:layout_constraintTop_toBottomOf="@id/filtername">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/studentlist"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp" />
+    </androidx.cardview.widget.CardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/studentimagecontainer"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginRight="15dp"
+        android:visibility="invisible"
+        app:cardCornerRadius="75dp"
+        app:cardElevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/studentCardView"
+        app:layout_constraintTop_toBottomOf="@id/buttonfilter">
+
+        <ImageView
+            android:id="@+id/studentimage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="visible"
+            tools:srcCompat="@tools:sample/avatars" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/selectedstudentname"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="36dp"
+        android:gravity="center"
+        android:text="@string/studentname"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="@id/studentimagecontainer"
+        app:layout_constraintStart_toStartOf="@id/studentimagecontainer"
+        app:layout_constraintTop_toBottomOf="@id/studentimagecontainer" />
+
+    <TextView
+        android:id="@+id/selectedstudentsurname"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="@string/studentsurname"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="@id/studentimagecontainer"
+        app:layout_constraintStart_toStartOf="@id/studentimagecontainer"
+        app:layout_constraintTop_toBottomOf="@id/selectedstudentname" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/teachertimetablecontainer"
+        android:layout_width="0dp"
+        android:layout_height="300dp"
+        android:layout_margin="16dp"
+        android:visibility="invisible"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/teachertimetable"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible" />
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

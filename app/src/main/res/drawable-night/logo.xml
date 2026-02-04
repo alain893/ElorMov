@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Glow behind logo -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#33FFFFFF"/> <!-- semi-transparent white glow -->
+            <size android:width="250dp" android:height="250dp"/>
+            <corners android:radius="125dp"/>
+        </shape>
+    </item>
+
+    <!-- Actual logo on top -->
+    <item android:drawable="@mipmap/elorrietalogo_foreground" />
+</layer-list>

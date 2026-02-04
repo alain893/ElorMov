@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CreateMeeting">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="440dp"
+        android:layout_height="81dp"
+        android:background="@drawable/blue_gradient"
+        android:minHeight="?attr/actionBarSize"
+        android:padding="0dp"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:id="@+id/toolbar_linear_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center|center_horizontal"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#00FFFFFF"
+                android:contentDescription="@string/back"
+                app:srcCompat="@drawable/back" />
+
+            <TextView
+                android:id="@+id/timetableTextView"
+                android:layout_width="290dp"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="@string/createMeetingTitle"
+                android:textColor="#FAF0F0"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <Button
+        android:id="@+id/createbutton"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="@string/createmeeting"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.485"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.91" />
+
+    <EditText
+        android:id="@+id/teacherid"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/teacherid"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.767" />
+
+    <EditText
+        android:id="@+id/studentid"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/studentid"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.676" />
+
+    <EditText
+        android:id="@+id/schoolid"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/idschoolmeeting"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.581" />
+
+    <EditText
+        android:id="@+id/titlenewmeeting"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/titlemeeting"
+        android:inputType="text"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.383" />
+
+    <EditText
+        android:id="@+id/day"
+        android:layout_width="107dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/day"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.115"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.282" />
+
+    <EditText
+        android:id="@+id/classroom"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/classname"
+        android:inputType="text"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.187" />
+
+    <EditText
+        android:id="@+id/week"
+        android:layout_width="107dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/week"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.282" />
+
+    <EditText
+        android:id="@+id/hour"
+        android:layout_width="110dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/hour"
+        android:inputType="number"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.89"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.282" />
+
+    <EditText
+        android:id="@+id/subjectnewmeeting"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:autofillHints=""
+        android:drawablePadding="8dp"
+        android:hint="@string/subjectmeeting"
+        android:inputType="text"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.489" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

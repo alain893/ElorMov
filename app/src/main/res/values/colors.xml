@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey_background">#E0E0E0</color>
+
+    <!-- General Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="panel_background">#F5F5F5F5</color>
+    <color name="dark_blue">#0D47A1</color>
+    <color name="light_blue">#1976D2</color>
+    <color name="border_color">#B0BEC5</color>
+
+    <!-- Text Colors -->
+    <color name="title_text">#0D47A1</color>
+    <color name="subtitle_text">#1976D2</color>
+    <color name="label_text">#263238</color>
+    <color name="input_text">#000000</color>
+    <color name="placeholder_text">#90A4AE</color>
+
+    <!-- Accent Colors -->
+    <color name="highlight">#FFB300</color>
+    <color name="success">#43A047</color>
+    <color name="error">#E53935</color>
+    <color name="info">#42A5F5</color>
+    <color name="warning">#FFEB3B</color>
+
+    <!-- Dark Colors -->
+    <!-- Backgrounds -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_panel">#1E2A38</color>
+    <color name="dark_border">#2C3E50</color>
+
+    <!-- Text -->
+    <color name="dark_text_primary">#E0E0E0</color>
+    <color name="dark_text_secondary">#90CAF9</color>
+
+    <!-- Accents -->
+    <color name="dark_highlight">#FFB300</color>
+    <color name="dark_success">#43A047</color>
+    <color name="dark_error">#E53935</color>
+    <color name="dark_info">#42A5F5</color>
+    <color name="dark_warning">#FFEB3B</color>
+
+</resources>

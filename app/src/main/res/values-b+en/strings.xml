@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">ElorMov</string>
+    <string name="title_activity_login">Login</string>
+    <string name="imageLogin">Company Image</string>
+
+    <string name="usertext">Username</string>
+    <string name="passwordtext">Password</string>
+    <string name="forgetpassword">Forgot your password?</string>
+    <string name="rememberme">Remember me</string>
+    <string name="loginbutton">Sign in</string>
+    <string name="useremail">Email</string>
+    <string name="username">First Name</string>
+    <string name="usersurname">Last Name</string>
+    <string name="timetable">Main Page</string>
+    <string name="seestudents">View Students</string>
+    <string name="seeteachers">View Teachers</string>
+    <string name="meeting">View Meetings</string>
+    <string name="buttoncamera">Take Photo</string>
+    <string name="logoutbutton">Log Out</string>
+    <string name="teachertimetable">Teacher Timetable</string>
+    <string name="studenttimetable">Student Timetable</string>
+    <string name="backprofile">Back to Profile</string>
+    <string name="weekfilter">Filter by Week</string>
+    <string name="filterbutton">Filter</string>
+    <string name="filterlastname">Enter Last Name</string>
+    <string name="filtername">Enter Name</string>
+    <string name="studentname">Student First Name</string>
+    <string name="studentsurname">Student Last Name</string>
+    <string name="studentimage">Student Image</string>
+    <string name="subject">Subject</string>
+    <string name="title">Title</string>
+    <string name="meetingbutton">Create Meeting</string>
+    <string name="changestate">Change Status</string>
+    <string name="login">LOGIN</string>
+    <string name="options">Options</string>
+    <string name="profile_title">Profile</string>
+    <string name="main_page">Main Page</string>
+    <string name="consult">Consult</string>
+    <string name="meetings">View Meetings</string>
+    <string name="logout">Logout</string>
+    <string name="back">Back</string>
+    <string name="createMeetingTitle">Create Meeting</string>
+    <string name="consultarusuarios">View Users</string>
+
+    <string name="createmeeting">Create</string>
+    <string name="classname">Class</string>
+    <string name="day">Day</string>
+    <string name="week">Week</string>
+    <string name="hour">Hour (9-14)</string>
+    <string name="titlemeeting">Title</string>
+    <string name="subjectmeeting">Topic</string>
+    <string name="idschoolmeeting">School ID</string>
+    <string name="studentid">Student ID</string>
+    <string name="teacherid">Teacher ID</string>
+
+    <string-array name="languages">
+        <item>Select Language</item>
+        <item>Es</item>
+        <item>Eu</item>
+        <item>En</item>
+    </string-array>
+</resources>

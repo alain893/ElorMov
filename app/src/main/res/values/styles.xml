@@ -1,0 +1,44 @@
+<resources>
+
+    <!-- Base Gradient Button -->
+    <style name="GradientButton.Base" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@null</item>
+
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+
+        <!-- Theme-aware text color -->
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:gravity">center</item>
+
+        <item name="android:background">@drawable/blue_gradient</item>
+    </style>
+
+
+    <!-- Variants -->
+    <style name="GradientButton.Primary" parent="GradientButton.Base" />
+    <style name="GradientButton.Red" parent="GradientButton.Base">
+        <item name="android:background">@drawable/red_gradient</item>
+    </style>
+    <style name="GradientButton.Green" parent="GradientButton.Base">
+        <item name="android:background">@drawable/green_gradient</item>
+    </style>
+    <style name="GradientButton.Orange" parent="GradientButton.Base">
+        <item name="android:background">@drawable/orange_yellow_gradient</item>
+    </style>
+    <style name="GradientButton.Teal" parent="GradientButton.Base">
+        <item name="android:background">@drawable/teal_gradient</item>
+    </style>
+    <style name="GradientButton.DarkBlue" parent="GradientButton.Base">
+        <item name="android:background">@drawable/dark_blue_gradient</item>
+    </style>
+    <style name="GradientButton.OrangeRed" parent="GradientButton.Base">
+        <item name="android:background">@drawable/orange_red_gradient</item>
+    </style>
+
+
+</resources>

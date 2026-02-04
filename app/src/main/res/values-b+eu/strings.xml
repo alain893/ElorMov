@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">ElorMov</string>
+    <string name="title_activity_login">Saioa hasi</string>
+    <string name="imageLogin">Enpresaren Irudia</string>
+
+    <string name="usertext">Erabiltzailea</string>
+    <string name="passwordtext">Pasahitza</string>
+    <string name="forgetpassword">Pasahitza ahaztu duzu?</string>
+    <string name="rememberme">Gogoan izan</string>
+    <string name="loginbutton">Saioa hasi</string>
+    <string name="useremail">Posta elektronikoa</string>
+    <string name="username">Izena</string>
+    <string name="usersurname">Abizenak</string>
+    <string name="timetable">Orrialde nagusia</string>
+    <string name="seestudents">Ikasleak ikusi</string>
+    <string name="seeteachers">Irakasleak ikusi</string>
+    <string name="meeting">Bilera ikusi</string>
+    <string name="buttoncamera">Argazkia atera</string>
+    <string name="logoutbutton">Saioa itxi</string>
+    <string name="teachertimetable">Irakaslearen ordutegia</string>
+    <string name="studenttimetable">Ikaslearen ordutegia</string>
+    <string name="backprofile">Profilaren atzera</string>
+    <string name="weekfilter">Astearen arabera iragazi</string>
+    <string name="filterbutton">Iragazi</string>
+    <string name="filterlastname">Abizena sartu</string>
+    <string name="filtername">Izena sartu</string>
+    <string name="studentname">Ikaslearen izena</string>
+    <string name="studentsurname">Ikaslearen abizena</string>
+    <string name="studentimage">Ikaslearen irudia</string>
+    <string name="subject">Gaia</string>
+    <string name="title">Izenburua</string>
+    <string name="meetingbutton">Bilera sortu</string>
+    <string name="changestate">Egoera aldatu</string>
+    <string name="login">SAIOA HASI</string>
+    <string name="options">Aukerak</string>
+    <string name="profile_title">Profila</string>
+    <string name="main_page">Orrialde nagusia</string>
+    <string name="consult">Kontsultatu</string>
+    <string name="meetings">Bilerak ikusi</string>
+    <string name="logout">Saioa itxi</string>
+    <string name="back">Atzera</string>
+    <string name="createMeetingTitle">Bilera sortu</string>
+    <string name="consultarusuarios">Erabiltzaileak ikusi</string>
+
+    <string name="createmeeting">Sortu</string>
+    <string name="classname">Klasea</string>
+    <string name="day">Eguna</string>
+    <string name="week">Astea</string>
+    <string name="hour">Ordua (9-14)</string>
+    <string name="titlemeeting">Izenburua</string>
+    <string name="subjectmeeting">Gaia</string>
+    <string name="idschoolmeeting">Eskolaren IDa</string>
+    <string name="studentid">Ikaslearen IDa</string>
+    <string name="teacherid">Irakaslearen IDa</string>
+
+    <string-array name="languages">
+        <item>Hizkuntza hautatu</item>
+        <item>Es</item>
+        <item>Eu</item>
+        <item>En</item>
+    </string-array>
+</resources>

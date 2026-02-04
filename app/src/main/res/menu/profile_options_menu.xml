@@ -1,0 +1,19 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/main_page"
+        android:title="@string/main_page" />
+
+    <item
+        android:id="@+id/consult"
+        android:title="@string/consult" />
+
+    <item
+        android:id="@+id/meetings"
+        android:title="@string/meetings" />
+
+    <item
+        android:id="@+id/logout"
+        android:title="@string/logout" />
+
+</menu>
